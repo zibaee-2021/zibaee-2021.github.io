@@ -1,23 +1,18 @@
-import { createRepositoryPanel } from './repository-tasks.js?v=4';
+import { createRepositoryPanel } from './repository-tasks.js?v=atlas1';
 
-const sources = {
-  'salsa-app': 'https://salsa-maru.onrender.com/public/todo.md',
-  'ada-app': 'https://ada-khcz.onrender.com/api/public-todo',
-  'lagtime-app': 'https://lagtime-estimator.onrender.com/public/todo.md',
-  'amyloid-experiments': 'https://salsa-maru.onrender.com/public/amyloid-experiments.md',
-  'helical-experiments': 'https://salsa-maru.onrender.com/public/helical-experiments.md',
-  'salsa-manuscript': './tasks/manuscripts/salsa-webapp.md',
-  'ada-manuscript': './tasks/manuscripts/ada.md',
-  'lagtime-manuscript': './tasks/manuscripts/lagtime-calculator.md',
-  'amyloid-manuscript': './tasks/manuscripts/amyloid-beta-sheet-contiguity.md',
-  'helical-manuscript': './tasks/manuscripts/salsa-helical-amphipathicity.md',
-  'ideas': './TodoList/thought-experiments.md',
+const projects = {
+  'salsa-app': 'SALSA', 'ada-app': 'ADA', 'lagtime-app': 'LTE',
+  'amyloid-experiments': 'amyloid-experiments', 'helical-experiments': 'helical-experiments',
+  'salsa-manuscript': 'salsa-webapp', 'ada-manuscript': 'ada',
+  'lagtime-manuscript': 'lagtime-calculator',
+  'amyloid-manuscript': 'amyloid-beta-sheet-contiguity',
+  'helical-manuscript': 'salsa-helical-amphipathicity',
+  'ideas': 'ideas',
 };
-const localPreview = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
 for (const figure of document.querySelectorAll('.gallery figure')) {
-  const source = localPreview ? `/__preview/tasks/${figure.id}.md` : sources[figure.id];
-  if (!sources[figure.id]) continue;
-  figure.querySelector('.panel-caption').prepend(createRepositoryPanel(figure, source));
+  const project = projects[figure.id];
+  if (!project) continue;
+  figure.querySelector('.panel-caption').prepend(createRepositoryPanel(figure, project));
 }
 
 function closeTaskPanelsOutside(target) {

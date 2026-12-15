@@ -1,0 +1,100 @@
+{
+  "SALSA": [
+    {
+      "id": "35d364f07d88",
+      "title": "Complete the synchronisation of localhost app to the live ADA app.",
+      "stage": 0,
+      "parent": null
+    },
+    {
+      "id": "12e5b835e574",
+      "title": "Set up the synchronisation.",
+      "stage": 0,
+      "parent": "35d364f07d88"
+    },
+    {
+      "id": "726605068870",
+      "title": "Update the frontend appearance/styling that indicates date of synchronisation.",
+      "stage": 0,
+      "parent": "35d364f07d88"
+    },
+    {
+      "id": "84c037d2930b",
+      "title": "Correct the frontend arrangement of How SALSA works helical amphipathicity with MHHM.",
+      "stage": 0,
+      "parent": null
+    },
+    {
+      "id": "1aa1769fe91a",
+      "title": "Implement the use of residue similarity (e.g. BLOSUM) as a scale for the Low Sequence Complexity SALSA calculation.",
+      "stage": 0,
+      "parent": null
+    }
+  ],
+  "ADA": [],
+  "LTE": [],
+  "amyloid-experiments": [],
+  "helical-experiments": [],
+  "ideas": [],
+  "salsa-webapp": [
+    {
+      "id": "e4d281461d01",
+      "title": "Take screenshots of the web app.",
+      "stage": 0,
+      "parent": null
+    },
+    {
+      "id": "f38e948feea6",
+      "title": "Discuss what is new in the web app, as compared to the original Java implementation.",
+      "stage": 0,
+      "parent": null
+    },
+    {
+      "id": "2022e49b0264",
+      "title": "Write small section on similar algorithms",
+      "stage": 0,
+      "parent": null
+    },
+    {
+      "id": "1c6c4baf9dbd",
+      "title": "Hydropathy plot",
+      "stage": 0,
+      "parent": "2022e49b0264"
+    },
+    {
+      "id": "55a184e97714",
+      "title": "Kernel Density Estimation",
+      "stage": 0,
+      "parent": "2022e49b0264"
+    },
+    {
+      "id": "6dfa0e71e476",
+      "title": "Mean Field Theory",
+      "stage": 0,
+      "parent": "2022e49b0264"
+    },
+    {
+      "id": "bc024f119129",
+      "title": "Write discussion",
+      "stage": 0,
+      "parent": null
+    },
+    {
+      "id": "575291788559",
+      "title": "Speculation on the application of SALSA for",
+      "stage": 0,
+      "parent": "bc024f119129"
+    },
+    {
+      "id": "66d645b249e7",
+      "title": "(To be specified.)",
+      "stage": 0,
+      "parent": "bc024f119129"
+    }
+  ],
+  "ada": [],
+  "lagtime-calculator": [],
+  "salsa-helical-amphipathicity": [],
+  "amyloid-beta-sheet-contiguity": [],
+  "ProtCLS": []
+}
