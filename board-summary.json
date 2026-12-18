@@ -1,0 +1,66 @@
+{
+  "apps": {
+    "SALSA": {
+      "groups": 3,
+      "ahead": 0,
+      "local": "v0.7",
+      "github": "v0.7",
+      "attempt": {
+        "status": "live"
+      },
+      "localChanges": true,
+      "deployed": true,
+      "releaseDates": {
+        "v0.1": "2026-09-09",
+        "v0.2": "2026-09-28",
+        "v0.3": "2026-10-06",
+        "v0.4": "2026-10-09",
+        "v0.5": "2026-10-16",
+        "v0.6": "2026-11-02",
+        "v0.7": "2026-11-23"
+      }
+    },
+    "ADA": {
+      "groups": 1,
+      "ahead": 0,
+      "local": "v0.5",
+      "github": "v0.5",
+      "attempt": {
+        "status": "live"
+      },
+      "localChanges": true,
+      "deployed": true,
+      "releaseDates": {
+        "v0.1": "2026-10-12",
+        "v0.2": "2026-10-16",
+        "v0.3": "2026-11-17",
+        "v0.4": "2026-11-18",
+        "v0.5": "2026-11-28"
+      }
+    },
+    "LTE": {
+      "groups": 0,
+      "ahead": 0,
+      "local": "v0.0",
+      "github": "v0.0",
+      "attempt": {
+        "status": "live"
+      },
+      "localChanges": false,
+      "deployed": true,
+      "releaseDates": {}
+    },
+    "ProtCLS": {
+      "groups": 4,
+      "ahead": 0,
+      "local": "v0.0",
+      "github": "v0.0",
+      "attempt": {
+        "status": "live"
+      },
+      "localChanges": true,
+      "deployed": true,
+      "releaseDates": {}
+    }
+  }
+}
