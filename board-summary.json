@@ -1,14 +1,14 @@
 {
   "apps": {
     "SALSA": {
-      "groups": 3,
+      "groups": 0,
       "ahead": 0,
       "local": "v0.7",
       "github": "v0.7",
       "attempt": {
         "status": "live"
       },
-      "localChanges": true,
+      "localChanges": false,
       "deployed": true,
       "releaseDates": {
         "v0.1": "2026-09-09",
@@ -51,14 +51,14 @@
       "releaseDates": {}
     },
     "ProtCLS": {
-      "groups": 4,
+      "groups": 0,
       "ahead": 0,
       "local": "v0.0",
       "github": "v0.0",
       "attempt": {
         "status": "live"
       },
-      "localChanges": true,
+      "localChanges": false,
       "deployed": true,
       "releaseDates": {}
     }
