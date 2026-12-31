@@ -1,7 +1,7 @@
 {
   "apps": {
     "SALSA": {
-      "groups": 4,
+      "groups": 5,
       "ahead": 0,
       "local": "v0.7",
       "attempt": {
