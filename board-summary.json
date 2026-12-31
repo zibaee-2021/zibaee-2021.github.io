@@ -23,10 +23,10 @@
       "local": "v0.5",
       "github": "v0.5",
       "attempt": {
-        "status": "live"
+        "status": "build_in_progress"
       },
       "localChanges": false,
-      "deployed": true,
+      "deployed": false,
       "releaseDates": {
         "v0.1": "2026-10-12",
         "v0.2": "2026-10-16",
